@@ -12,10 +12,10 @@ window.onscroll = () => {
 }
 
 const typed = new Typed('.multiple-text', {
-      strings: ['Frontend Developer', 'App Developer', 'Game Developer'],
-      typeSpeed: 80,
-      backSpeed: 80,
-      backDelay: 1200,
+      strings: ['Full-Stack Developer', 'Game Developer', 'Mobile App Developer', 'Graphics Programmer'],
+      typeSpeed: 75,
+      backSpeed: 60,
+      backDelay: 1300,
       loop: true,
     });
 
